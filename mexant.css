@@ -1,0 +1,494 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: arial;
+}
+
+.main {
+    background-image: url('C:/Users/BAAP/Downloads/slide-01.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 650px;
+    margin-top: -40px;
+    color: white;
+
+
+}
+
+.flex {
+    display: flex;
+
+}
+
+img {
+    margin-left: 45px;
+    margin-top: 20px;
+}
+
+
+
+
+button {
+    height: 40px;
+    width: 110px;
+    margin-left: 30px;
+    margin-top: 40px;
+    background-color: green;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    color: white;
+}
+
+select {
+    height: 20px;
+    width: 70px;
+    background-color: #c0c0c000;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 15px;
+    margin-top: -12px;
+    margin-left: 5px;
+
+}
+
+
+
+h1 {
+    color: white;
+    font-size: 45px;
+    font-family: arial;
+    margin-left: 50px;
+    margin-top: 40px;
+
+}
+
+.t {
+    text-align: left;
+    font-size: 18px;
+    font-family: arial;
+    padding-top: 30px;
+    margin-left: -72px;
+}
+
+.line {
+    width: 80px;
+    height: 6px;
+    border-radius: 3px;
+    background-color: #fff;
+    margin-top: 50px;
+    margin-left: 58px;
+}
+
+.but1 {
+    background-color: green;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    margin-left: 62px;
+}
+
+.but2 {
+    background-color: red;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 7px;
+
+}
+
+.d {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 150px;
+
+
+}
+
+.a {
+    margin-top: 50px;
+    margin-left: 200px;
+}
+
+.a:hover {
+    color: orange;
+}
+
+.b {
+    margin-top: 50px;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+.b:hover {
+    color: orange;
+}
+
+.page2 {
+    background-color: whitesmoke;
+    height: 3885px;
+}
+
+.aa {
+    display: flex;
+}
+
+.pg {
+    height: 210px;
+    width: 420px;
+    background-color: white;
+    margin-left: 45px;
+    margin-top: 150px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 7px gray;
+}
+
+.ag {
+    height: 210px;
+    width: 420px;
+    background-color: white;
+    margin-left: 50px;
+    margin-top: 150px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 7px gray;
+}
+
+.bg {
+    height: 210px;
+    width: 420px;
+    background-color: white;
+    margin-left: 45px;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 7px gray;
+}
+
+.cg {
+    height: 210px;
+    width: 420px;
+    background-color: white;
+    margin-left: 53px;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 7px gray;
+}
+
+.dg {
+    height: 210px;
+    width: 420px;
+    background-color: white;
+    margin-left: 50px;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 7px gray;
+}
+
+.fg {
+    height: 210px;
+    width: 420px;
+    background-color: white;
+    margin-left: 50px;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 7px gray;
+}
+
+img {
+    margin-top: 40px;
+    margin-left: 30px;
+}
+
+h2 {
+    margin-left: 130px;
+    margin-top: -65px;
+}
+
+.p {
+    margin-left: 130px;
+    margin-top: 20px;
+    font-family: Microsoft JhengHei;
+    font-size: 15px;
+}
+
+.cc {
+    background-image: url('C:/Users/BAAP/Downloads/cta-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    margin-top: 120px;
+    display: flex;
+}
+
+.h {
+    padding-top: 30px;
+    font-weight: 700;
+}
+
+.bb {
+    background-color: red;
+    height: 45px;
+    width: 170px;
+}
+
+.dd {
+    margin-left: 80px;
+    margin-top: 100px;
+}
+
+
+.ee {
+    height: 45px;
+    width: 170px;
+}
+
+.n {
+    text-align: center;
+}
+
+.h6 {
+    font-family: sans-serif;
+    font-size: 20px;
+    color: #916d2b;
+    padding-top: 100px;
+}
+
+.k {
+    padding-top: 10px;
+    font-size: 33px;
+    font-weight: 700;
+}
+
+.wc {
+    margin-top: 50px;
+    margin-left: 20px;
+}
+
+.web {
+    background-color: white;
+    color: #ff511a;
+    font-size: 18px;
+    font-family: arial;
+    box-shadow: 0px 1px 2px gray;
+    font-weight: 700;
+    height: 50px;
+    width: 150px;
+
+}
+
+.cd {
+    background-color: white;
+    color: black;
+    font-size: 18px;
+    font-family: arial;
+    font-weight: 700;
+    height: 50px;
+    width: 150px;
+    box-shadow: 0px 1px 2px gray;
+}
+
+
+.op {
+    margin-left: 100px;
+    margin-top: -50px;
+    font-weight: 750;
+    font-size: 30px;
+}
+
+.nn {
+    padding-top: 70px;
+    padding-left: 100px;
+    font-size: 18px;
+}
+
+.nm {
+    padding-top: 60px;
+    margin-left: 100px;
+    font-size: 18px;
+}
+
+.co {
+    background-color: #43ba7f;
+    color: white;
+    margin-left: 5px;
+    height: 50px;
+    width: 150px;
+}
+
+.zz {
+    background-image: url('C:/Users/BAAP/Downloads/calculator-bg.jpg');
+    height: 550px;
+    width: 100%;
+    margin-top: 170px;
+}
+
+.ff {
+    display: flex;
+}
+
+.dd {
+    margin-top: -40px;
+    margin-left: 60px;
+}
+
+.yd {
+    color: #ff511a;
+    font-size: 19px;
+    font-weight: 700;
+    padding-top: 80px;
+    padding-left: 31px;
+}
+
+.pp {
+    margin-left: 0px;
+    margin-top: -76px;
+    margin-left: 550px;
+}
+
+.ip {
+    height: 40px;
+    width: 170px;
+    margin-left: 550px;
+    border-radius: 5px;
+    background-color: #00ffdc6b;
+    border: none;
+
+}
+
+.mg {
+    margin-left: 550px;
+    color: white;
+}
+
+.em {
+    height: 40px;
+    width: 170px;
+    margin-left: 40px;
+    border-radius: 5px;
+    background-color: #00ffdc6b;
+    border: none;
+
+}
+
+.lb {
+    padding-left: 40px;
+    color: white;
+}
+
+.su {
+    height: 40px;
+    width: 38%;
+    margin-left: 550px;
+    border-radius: 5px;
+    margin-top: 0px;
+    background-color: #00ffdc6b;
+    border: none;
+    color: white;
+    font-size: 14px;
+}
+
+.sg {
+    margin-left: 550px;
+    color: white;
+    margin-top: 25px;
+}
+
+.aaa {
+    background-color: red;
+    margin-left: 552px;
+    height: 40px;
+    width: 150px;
+}
+
+.nnn {
+    text-align: center;
+}
+
+.h66 {
+    font-family: sans-serif;
+    font-size: 20px;
+    color: #916d2b;
+    padding-top: 100px;
+}
+
+.kk {
+    padding-top: 5px;
+    font-size: 33px;
+    font-weight: 700;
+}
+
+.bgm {
+    height: 440.4px;
+    width: 750px;
+    background-color: white;
+    margin-left: 150px;
+    margin-top: 80px;
+    border-radius: 10px;
+    box-shadow: 0px 1px 2px gray;
+}
+
+.bgmi {
+    margin-left: 439.5px;
+    height: 440px;
+    width: 310px;
+    margin-top: 0px;
+}
+
+.koma {
+    height: 120px;
+    width: 150px;
+    margin-top: -450px;
+}
+
+
+.ppp {
+    color: black;
+    font-size: 17px;
+    padding-left: 35px;
+    margin-top: 20px;
+}
+
+.dvvv {
+    color: #212741;
+    font-size: 24px;
+    padding-top: 70px;
+    padding-left: 40px;
+}
+
+.ceo {
+    color: green;
+    margin-left: 40px;
+    padding-top: 10px;
+    font-size: 16px;
+}
+
+.ff {
+    background-color: #212741;
+    height: 180px;
+    width: 100%;
+    margin-top: 100px;
+}
+
+.iim {
+    height: 40px;
+    margin-top: 80px;
+}
+
+.valo {
+    background-color: #181d30;
+    height: 80px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    padding-top: 50px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.ptt {
+    padding-top: 10px;
+    font-weight: 500;
+}
